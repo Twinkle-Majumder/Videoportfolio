@@ -333,7 +333,7 @@ export function CinemaModal({ project, onClose }: CinemaModalProps) {
                     <div
                       className={`relative flex w-full shrink-0 items-center justify-center overflow-hidden bg-[#0A0A0A] ${
                         parsedSource.type === 'instagram'
-                          ? 'min-h-[480px] sm:min-h-[540px] py-3'
+                          ? 'min-h-[380px] sm:min-h-[450px] py-3 px-3'
                           : 'aspect-video'
                       }`}
                     >
@@ -343,8 +343,8 @@ export function CinemaModal({ project, onClose }: CinemaModalProps) {
                           title={`${project.title} Instagram Reel player`}
                           allow="autoplay; fullscreen; picture-in-picture"
                           allowFullScreen
-                          className={`h-[480px] sm:h-[520px] w-full border-0 rounded-lg bg-black ${
-                            project.aspect === '9:16' ? 'max-w-[380px]' : 'max-w-[540px]'
+                          className={`h-[380px] sm:h-[450px] w-full border-0 rounded-lg bg-black ${
+                            project.aspect === '9:16' ? 'max-w-[360px]' : 'max-w-[540px]'
                           }`}
                         />
                       ) : parsedSource.type === 'youtube' || parsedSource.type === 'vimeo' ? (

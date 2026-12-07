@@ -154,9 +154,10 @@ export const SITE_META = {
     thumbnail: '/assets/aistudio/Screen_Shot_2026-12-07_at_10.21.24_55efce10.png',
     trimShadow: true,
     /**
-     * Swap in your YouTube, Vimeo, or direct MP4 Showreel link here.
+     * Swap in your YouTube, Vimeo, Instagram Reel, or direct MP4 Showreel link here.
      */
-    videoUrl: '',
+    videoUrl:
+      'https://www.instagram.com/reel/DgolKGdC1_V/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==',
     logline:
       'Ninety-eight cuts spanning nocturnal edits, ribbed-glass title graphics, bold key-art campaigns, and kinetic identity reveals.',
     breakdown: {
