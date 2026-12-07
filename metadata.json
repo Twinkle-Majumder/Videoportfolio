@@ -1,0 +1,8 @@
+{
+  "name": "M. Solis — Video Editing & Cinematography",
+  "description": "Dark editorial video editing, motion graphics, and cinematography portfolio featuring showreel, filterable works, color grading breakdowns, and studio booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

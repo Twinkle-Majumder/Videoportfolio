@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --color-obsidian: #121212;
+  --color-surface: #1A1A1A;
+  --color-paper: #F4F1EA;
+  --color-crimson: #8B0018;
+  --color-tangerine: #D95D24;
+  --color-ash: #8C857B;
+}
+
+@layer base {
+  html {
+    background-color: #121212;
+    color: #F4F1EA;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #121212;
+    color: #F4F1EA;
+  }
+
+  /* Custom editorial cursor: hide native cursor only on fine desktop pointers when active */
+  @media (hover: hover) and (pointer: fine) {
+    body.has-editorial-cursor,
+    body.has-editorial-cursor a,
+    body.has-editorial-cursor button,
+    body.has-editorial-cursor [role="button"] {
+      cursor: none;
+    }
+  }
+}
+
+/* Editorial Marquee (compositor-only transform) */
+@keyframes editorial-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-editorial-marquee {
+  animation: editorial-marquee 32s linear infinite;
+  will-change: transform;
+}
+
+.marquee-container:hover .animate-editorial-marquee {
+  animation-play-state: paused;
+}
+
+/* Subtle REC dot pulse (opacity only, compositor-safe) */
+@keyframes rec-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+.animate-rec-pulse {
+  animation: rec-pulse 1.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-editorial-marquee,
+  .animate-rec-pulse {
+    animation: none;
+  }
+}
